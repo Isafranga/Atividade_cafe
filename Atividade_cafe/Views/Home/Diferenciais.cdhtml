@@ -1,0 +1,12 @@
+﻿using Microsoft.AspNetCore.Mvc;
+
+namespace Atividade_cafe.Views.Home
+{
+    public class Diferenciais : Controller
+    {
+        public IActionResult Index()
+        {
+            return View();
+        }
+    }
+}
